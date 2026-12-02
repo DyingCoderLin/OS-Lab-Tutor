@@ -80,19 +80,24 @@ specific reason to expect a transient failure to clear.
 
 ## Handout map
 
-Start with the code walkthrough in `../Pages/Lab3/RTFSC.md`. Assign the eight marked TODOs in handout order. Each row identifies one blank.
+Start with the code walkthrough in `../Pages/Lab3/RTFSC.md`. Assign the thirteen marked TODOs in handout order. Each row identifies one blank.
 All source paths are relative to `Lab3/`.
 
 | Exercise | Source and symbol | Student work | Handout |
 | --- | --- | --- | --- |
-| 2 | `kernel/object/thread.c` · `create_root_thread` | Read the segment offset, virtual address, file size and memory size and check the size relationship. | `../Pages/Lab3/thread.md` |
-| 2 | `kernel/object/thread.c` · `create_root_thread` | Create a memory object for the segment. | `../Pages/Lab3/thread.md` |
-| 2 | `kernel/object/thread.c` · `create_root_thread` | Copy the file-backed bytes into the segment memory object. | `../Pages/Lab3/thread.md` |
-| 2 | `kernel/object/thread.c` · `create_root_thread` | Translate ELF flags into virtual memory mapping permissions. | `../Pages/Lab3/thread.md` |
-| 5 | `kernel/arch/aarch64/irq/irq_entry.S` · `el1_vector` | Populate the 16 exception vector entries in architectural order. | `../Pages/Lab3/fault.md` |
-| 5 | `kernel/arch/aarch64/irq/irq_entry.S` · `sync_el1h` | Dispatch the EL1 synchronous exception to the C handler and update the saved return address. | `../Pages/Lab3/fault.md` |
-| 6 | `kernel/arch/aarch64/irq/irq_entry.S` · `exception_enter` | Allocate the context frame and save general-purpose registers x0 through x29. | `../Pages/Lab3/syscall.md` |
-| 6 | `kernel/arch/aarch64/irq/irq_entry.S` · `exception_exit` | Restore x0 through x29 and release the context frame. | `../Pages/Lab3/syscall.md` |
+| 1 | `kernel/object/cap_group.c` · `sys_create_cap_group` | Allocate the capability group for the new process. | `../Pages/Lab3/thread.md` |
+| 1 | `kernel/object/cap_group.c` · `sys_create_cap_group` | Initialize the group from user arguments and handle failure. | `../Pages/Lab3/thread.md` |
+| 1 | `kernel/object/cap_group.c` · `sys_create_cap_group` | Allocate the virtual address space for the new process. | `../Pages/Lab3/thread.md` |
+| 1 | `kernel/object/cap_group.c` · `create_root_cap_group` | Allocate the root capability group. | `../Pages/Lab3/thread.md` |
+| 1 | `kernel/object/cap_group.c` · `create_root_cap_group` | Initialize the root group with its designated badge. | `../Pages/Lab3/thread.md` |
+| 1 | `kernel/object/cap_group.c` · `create_root_cap_group` | Allocate the root virtual address space. | `../Pages/Lab3/thread.md` |
+| 1 | `kernel/object/cap_group.c` · `create_root_cap_group` | Install the address-space capability and record its slot. | `../Pages/Lab3/thread.md` |
+| 3 | `kernel/arch/aarch64/sched/context.c` · `init_thread_ctx` | Set the initial stack, entry address and processor state for the thread type. | `../Pages/Lab3/thread.md` |
+| 5 | `kernel/arch/aarch64/irq/irq_entry.S` · `sync_el1t` | Dispatch exceptions from this shared entry to the unexpected-exception handler. | `../Pages/Lab3/fault.md` |
+| 6 | `kernel/arch/aarch64/irq/irq_entry.S` · `exception_enter` | Save the link register, user stack pointer, exception return address and processor state in the frame. | `../Pages/Lab3/syscall.md` |
+| 6 | `kernel/arch/aarch64/irq/irq_entry.S` · `exception_exit` | Reload those four saved values from the frame. | `../Pages/Lab3/syscall.md` |
+| 6 | `kernel/arch/aarch64/irq/irq_entry.S` · `switch_to_cpu_stack` | Locate the kernel stack pointer in the current CPU’s local data. | `../Pages/Lab3/syscall.md` |
+| 8 | `user/chcore-libc/libchcore/porting/overrides/src/chcore-port/stdio.c` · `put` | Send the output buffer and its length to the kernel. | `../Pages/Lab3/syscall.md` |
 
 Thinking questions 4 and 7 are available for discussion without a written
 submission. Keep original exercise/TODO numbers and established
@@ -110,8 +115,7 @@ From `Lab3/`, use `make` or `make build` to check compilation and `make grade` f
 | Printf | `Welcome to ChCore shell!` | 20 |
 | Userland App | `Hello ChCore!` | 20 |
 
-Cap Create Pretest checks root capability group creation before ELF loading. Exercise 2 has no
-separate checkpoint. Printf checks shell output and Userland App checks the output of `hello_world.bin`. These are stages of the integrated tests, not
+Cap Create Pretest checks root capability group creation before ELF loading. Printf checks shell output and Userland App checks the output of `hello_world.bin`. These are stages of the integrated tests, not
 isolated per-TODO targets. A later unfinished stage may fail.
 
 Completion is 100/100 across these five items. For failed items, use the actual output to suggest observations the student can make in GDB. A missing later checkpoint can have an earlier cause.
