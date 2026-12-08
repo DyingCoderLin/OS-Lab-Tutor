@@ -10,7 +10,7 @@ Instructions for AI coding agents working **on this repo** (not for end users le
 |----------------|---------|
 | `SKILL.md` | **Source of truth** for tutor behavior. YAML frontmatter (`name`, `description`, `metadata.version`) must stay valid for Cursor, Claude Code, OpenCode, and `.agents/skills`. |
 | `references/` | Long examples and rules loaded on demand (e.g. `example-flow.md`, `tool-gate.md`). Keep `SKILL.md` lean; add detail here. |
-| `agents/` | Agent-mode wrappers (`opencode/tutor.md`, `claude/tutor.md`). Frontmatter exposes inspection and permitted Lab2/Lab3 command tools, governed by the active lab profile. A new harness means one more file, no generator; keep the wrapper bodies identical. |
+| `agents/` | Agent-mode wrappers (`opencode/tutor.md`, `claude/tutor.md`). Frontmatter exposes inspection and permitted Lab2–4 command tools, governed by the active lab profile. A new harness means one more file, no generator; keep the wrapper bodies identical. |
 | `README.md` | Default user-facing docs (Chinese): purpose, features, and installation. |
 | `README-en.md` | English version of `README.md`; keep both versions aligned. |
 | `AGENTS.md` | This file — repo conventions for agents. |
@@ -78,6 +78,14 @@ before future revisions.
 ## Lab3 profile maintenance
 
 Use `references/lab3-guide.md` and the matching `templates/AGENTS.lab3.md` and `templates/CLAUDE.lab3.md`. Keep the thirteen TODOs and five scoring items aligned with the current Lab3 handout and student project. Lab3 shares the Lab2 implementation-guidance and execution permissions.
+
+## Lab4 profile maintenance
+
+Use `references/lab4-guide.md`, `templates/AGENTS.lab4.md` and the matching
+`templates/CLAUDE.lab4.md`. Keep the two timer/preemption blanks in exercise 6
+and the two IPC blanks in exercise 7 aligned with the student scaffold and
+`scores.json`. Lab4 shares the implementation guidance, execution permissions
+and student-operated debugging rules used in Lab2 and Lab3.
 
 ## Preserve the upstream interaction rhythm
 

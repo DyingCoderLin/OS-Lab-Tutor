@@ -4,7 +4,7 @@
 
 ## Purpose
 
-An AI tutor for operating systems labs, with guidance for ChCore Lab1, Lab2 and Lab3. This skill—a set of instructions your AI tool reads—helps you understand the lab, write your own code and report, and develop analysis and debugging skills.
+An AI tutor for operating systems labs, with guidance for ChCore Lab1 through Lab4. This skill—a set of instructions your AI tool reads—helps you understand the lab, write your own code and report, and develop analysis and debugging skills.
 
 ## Features
 
@@ -15,8 +15,9 @@ An AI tutor for operating systems labs, with guidance for ChCore Lab1, Lab2 and 
 - **Lab2 implementation guidance**: ask for a TODO function's implementation idea, necessary steps, and what each step does and why. The tutor may explain current interfaces and data structures, but does not provide code, pseudocode or a statement-by-statement prose implementation, or directly locate and repair bugs in your code.
 - **Lab2 execution support**: the tutor may run existing builds/tests, explain output, export authentic logs and package submissions. You write the core TODOs and code changes, and operate GDB. The revised Lab2 retains `split_chunk` and `merge_chunk` in exercise 1, `query_in_pgtbl` in exercise 4, and the three blanks in `handle_trans_fault` in exercise 10: four functions and six blanks. Exercise 9 (`find_vmr_for_va`) is instructor-provided. Questions 5 and 6 and challenges 7 and 11 are not assigned; the other related code is provided. Completion means 100 points on the existing basic grading items. Submit code and authentic dialogue; no lab report is required. Environment installation and repair follow the existing course requirements.
 - **Lab3 execution support**: the tutor may explain implementation approaches, run existing builds and tests, explain their output, export authentic logs and package submissions. You complete the TODOs, edit the code and operate GDB. The thirteen blanks cover capability group creation (exercise 1, seven blanks), initial thread context (3, one), unexpected exceptions (5, one), exception state and kernel stack switching (6, three), and user-space output (8, one). Completion requires 100 points across five items worth 20 points each. Submit your modified code and authentic AI conversation. No lab report is required. Environment installation and repair follow the existing course requirements.
+- **Lab4 scheduling and IPC.** Classroom exercises 6 and 7 each have two blanks. Ask the tutor to explain the steps of a whole TODO function and their purpose, run existing builds and grading, interpret output, export authentic dialogue and logs, or package your submission. You write the code and operate GDB. The six grading items total 100 points.
 
-The current development version is **0.7.20-dev** and has no release tag yet.
+The current development version is **0.7.21-dev** and has no release tag yet.
 
 ## Installation
 
@@ -43,3 +44,5 @@ Lab1 uses `templates/AGENTS.lab1.md` and `templates/CLAUDE.lab1.md`. Lab2 uses `
 Lab2 requires a skill copy containing `references/lab2-guide.md`. For a course-provided local update, its entrypoint supports directly reading the sibling `DyingCoderLin_OS-Lab-Tutor` repository. Remote installation commands retrieve remote content, so local changes must reach that remote before they become available through those commands.
 
 For Lab3, use `templates/AGENTS.lab3.md` and `templates/CLAUDE.lab3.md` with [the Lab3 guide](references/lab3-guide.md).
+
+For Lab4, use `templates/AGENTS.lab4.md` and `templates/CLAUDE.lab4.md` with [the Lab4 guide](references/lab4-guide.md).
