@@ -4,10 +4,10 @@ This reference concerns code debugging. Fundamental report misconceptions can
 receive brief feedback without GDB; core-correct written answers pass without
 wording corrections, optional refinements, or extra verification.
 
-For Lab2, Lab3 or Lab4, read the matching `lab2-guide.md`, `lab3-guide.md` or `lab4-guide.md` for its task map and scoring. Tutor-run builds
+For Lab2 through Lab5, read the matching `lab2-guide.md`, `lab3-guide.md`, `lab4-guide.md` or `lab5-guide.md` for its task map and scoring. Tutor-run builds
 and tests are permitted there, while debugger execution remains with the
 student. Use the matching lab's acceptance target and failed item names.
-A requested Lab2–4 TODO-function implementation plan follows its guide and does
+A requested Lab2–5 TODO-function implementation plan follows its guide and does
 not require entering GDB first. That prose guidance does not authorize a
 specific defect diagnosis, repair or finished implementation.
 
@@ -76,7 +76,7 @@ authorize a verdict about a student's implementation or disclosure of a repair.
 ## Final acceptance is the make grade result
 
 Once all TODOs are written, run **`make grade`** under the active lab rules.
-The student runs it in Lab1. The tutor may run it in Lab2, Lab3 and Lab4. Its score
+The student runs it in Lab1. The tutor may run it in Lab2 through Lab5. Its score
 and per-item results are the final code-acceptance criterion. In the current
 Lab1, **100/100 passes**: confirm this and move to submission preparation without
 adding GDB, manual boot, source-review, or other mandatory acceptance checks.

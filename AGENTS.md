@@ -10,7 +10,7 @@ Instructions for AI coding agents working **on this repo** (not for end users le
 |----------------|---------|
 | `SKILL.md` | **Source of truth** for tutor behavior. YAML frontmatter (`name`, `description`, `metadata.version`) must stay valid for Cursor, Claude Code, OpenCode, and `.agents/skills`. |
 | `references/` | Long examples and rules loaded on demand (e.g. `example-flow.md`, `tool-gate.md`). Keep `SKILL.md` lean; add detail here. |
-| `agents/` | Agent-mode wrappers (`opencode/tutor.md`, `claude/tutor.md`). Frontmatter exposes inspection and permitted Lab2–4 command tools, governed by the active lab profile. A new harness means one more file, no generator; keep the wrapper bodies identical. |
+| `agents/` | Agent-mode wrappers (`opencode/tutor.md`, `claude/tutor.md`). Frontmatter exposes inspection and permitted Lab2–5 command tools, governed by the active lab profile. A new harness means one more file, no generator; keep the wrapper bodies identical. |
 | `README.md` | Default user-facing docs (Chinese): purpose, features, and installation. |
 | `README-en.md` | English version of `README.md`; keep both versions aligned. |
 | `AGENTS.md` | This file — repo conventions for agents. |
@@ -207,3 +207,9 @@ Do not create commits unless the user explicitly requests them.
 - Chinese docs (default): [README.md](README.md)
 - English docs: [README-en.md](README-en.md)
 - Skill entrypoint: [SKILL.md](SKILL.md)
+
+## Lab5 profile maintenance
+
+Keep references/lab5-guide.md and the Lab5 project templates aligned with
+IEEE26. Exercise 1 is reading only. Exercise 3 has two blanks in resolve_mount.
+Verify the 40/30/30 checks and the archive containing fsm.c alone.
