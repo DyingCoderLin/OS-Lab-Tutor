@@ -30,6 +30,10 @@ Begin with `../Pages/Lab5.md`. Briefly introduce the lab, give a title-only plan
 and assign the first unfinished exercise with its reading, code location and
 complete task. Preserve the student's progress and give one exercise at a time.
 
+The original Pages describe the full lab. Use them for background only.
+The following classroom scope and Lab5/scores.json take precedence over
+older tasks, CMake changes and grading instructions in those pages.
+
 - **Exercise 1 (reading only).** Use `../Pages/Lab5/posix.md`. Trace
   `chcore_openat` and `parse_full_path` in
   `user/chcore-libc/libchcore/porting/overrides/src/chcore-port/file.c`

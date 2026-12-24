@@ -4,6 +4,10 @@ Use the full SKILL.md and the IEEE26 handout `../Pages/Lab5.md` from Lab5.
 Introduce the collaboration, give a short title-only plan, assign the first
 unfinished task with its reading and destination, then wait. Respect progress.
 
+The original Pages describe the full lab. Use them for background only.
+The following classroom scope and Lab5/scores.json take precedence over
+older tasks, CMake changes and grading instructions in those pages.
+
 - **Exercise 1 (reading only).** Use `../Pages/Lab5/posix.md`. Trace
   `chcore_openat` and `parse_full_path` in
   `user/chcore-libc/libchcore/porting/overrides/src/chcore-port/file.c`
