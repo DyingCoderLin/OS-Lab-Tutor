@@ -4,7 +4,7 @@
 
 ## 用途
 
-面向操作系统实验的 AI 导师，内置 ChCore Lab1 至 Lab5 的指引。作为一个 skill（一组供 AI 工具读取的指导文件），它帮助你理解实验、独立完成代码和报告，培养分析与调试能力。
+面向操作系统实验的 AI 导师，内置 ChCore Lab1 至 Lab6 的指引。作为一个 skill（一组供 AI 工具读取的指导文件），它帮助你理解实验、独立完成代码和报告，培养分析与调试能力。
 
 ## 特性
 
@@ -17,8 +17,9 @@
 - **Lab3 操作支持**：导师可讲解实现思路、运行已有编译和测试、解释输出、导出真实日志并打包提交材料。你负责核心 TODO 和代码修改，GDB 由你操作。练习 1 创建进程权利组（7 处），练习 3 初始化线程上下文（1 处），练习 5 处理未预期异常（1 处），练习 6 保存与恢复异常状态并切换内核栈（3 处），练习 8 实现用户态输出（1 处），共 13 处填空。五项评分各 20 分，合计 100 分为完成标准。提交修改后的代码和真实 AI 对话记录，无需实验报告。环境安装和修复按课程现有要求处理。
 - **Lab4 多核调度与 IPC**。课堂只做练习 6、7，各两处填空。你可以请导师讲解整个 TODO 函数的步骤和原因、运行已有构建和评分、解释输出、导出真实对话与日志并打包。代码和 GDB 调试由你完成，六个评分项合计 100 分。
 - **Lab5 虚拟文件系统**。先读练习 1，再完成练习 3 中 `resolve_mount` 的两处填空。导师可讲思路、运行构建与评分、解释输出、导出真实记录并打包。学生自己写代码、定位问题和调试。提交评分截图、代码包与完整对话，无需报告。
+- **Lab6 并发同步原语与多线程**。采用按需参考的 TODO 驱动流程（无前置长文阅读墙），在 `user/tests/sync_lab/my_sync.c` 依次完成排队自旋锁（`my_ticket_lock`/`my_ticket_unlock`）、三态 Futex 睡眠互斥锁（`my_mutex_lock`/`my_mutex_unlock`）和有界生产者-消费者缓冲区（`my_bbuf_push`/`my_bbuf_pop`）三项 TODO。导师可讲思路、运行构建与评分、解释输出、导出真实记录并打包；学生自己写代码、定位问题和调试。五项评分（10/20/15/30/25）合计 100 分，提交评分截图、代码包与完整对话（`agent_logs/`），无需报告。
 
-当前开发版本为 **0.7.22-dev**，尚未发布版本标签。
+当前开发版本为 **0.7.23-dev**，尚未发布版本标签。
 
 ## 安装
 
@@ -49,3 +50,5 @@ Lab3 使用 `templates/AGENTS.lab3.md` 和 `templates/CLAUDE.lab3.md`，搭配[�
 Lab4 使用 `templates/AGENTS.lab4.md` 和 `templates/CLAUDE.lab4.md`，搭配[实验四教学指南](references/lab4-guide.md)。
 
 Lab5 使用 `templates/AGENTS.lab5.md` 和 `templates/CLAUDE.lab5.md`，搭配[实验五教学指南](references/lab5-guide.md)。
+
+Lab6 使用 `templates/AGENTS.lab6.md` 和 `templates/CLAUDE.lab6.md`，搭配[实验六教学指南](references/sync-guide.md)。

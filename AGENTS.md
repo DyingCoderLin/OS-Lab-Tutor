@@ -10,7 +10,7 @@ Instructions for AI coding agents working **on this repo** (not for end users le
 |----------------|---------|
 | `SKILL.md` | **Source of truth** for tutor behavior. YAML frontmatter (`name`, `description`, `metadata.version`) must stay valid for Cursor, Claude Code, OpenCode, and `.agents/skills`. |
 | `references/` | Long examples and rules loaded on demand (e.g. `example-flow.md`, `tool-gate.md`). Keep `SKILL.md` lean; add detail here. |
-| `agents/` | Agent-mode wrappers (`opencode/tutor.md`, `claude/tutor.md`). Frontmatter exposes inspection and permitted Lab2–5 command tools, governed by the active lab profile. A new harness means one more file, no generator; keep the wrapper bodies identical. |
+| `agents/` | Agent-mode wrappers (`opencode/tutor.md`, `claude/tutor.md`). Frontmatter exposes inspection and permitted Lab2–6 command tools, governed by the active lab profile. A new harness means one more file, no generator; keep the wrapper bodies identical. |
 | `README.md` | Default user-facing docs (Chinese): purpose, features, and installation. |
 | `README-en.md` | English version of `README.md`; keep both versions aligned. |
 | `AGENTS.md` | This file — repo conventions for agents. |
@@ -213,3 +213,14 @@ Do not create commits unless the user explicitly requests them.
 Keep references/lab5-guide.md and the Lab5 project templates aligned with
 IEEE26. Exercise 1 is reading only. Exercise 3 has two blanks in resolve_mount.
 Verify the 40/30/30 checks and the archive containing fsm.c alone.
+
+## Lab6 profile maintenance
+
+Keep `references/sync-guide.md` and `templates/AGENTS.lab6.md` /
+`templates/CLAUDE.lab6.md` aligned with `Pages/Lab6.md`,
+`Pages/Lab6/reference.md`, and `Lab6/scores.json`. Follow the just-in-time
+TODO-driven flow (no upfront reading wall) for the three TODOs in
+`user/tests/sync_lab/my_sync.c`: `my_ticket_lock`/`my_ticket_unlock`,
+`my_mutex_lock`/`my_mutex_unlock`, and `my_bbuf_push`/`my_bbuf_pop`. Verify
+the 10/20/15/30/25 checks, static ELF/ordering audit, deadlock partial credit,
+and `lab6.tar.gz` containing `user/tests/sync_lab/my_sync.c` alone.
